@@ -1,0 +1,23 @@
+# Android
+.gradle/
+.idea/
+*.iml
+build/
+local.properties
+
+# API Keys
+*.keystore
+*.jks
+
+# Build
+*.apk
+*.ap_
+*.dex
+
+# IDE
+*.swp
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
