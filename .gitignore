@@ -1,0 +1,25 @@
+# Backend
+backend/target/
+backend/.idea/
+backend/*.iml
+backend/.log
+backend/application-dev.properties
+
+# Frontend
+frontend/.gradle
+frontend/.idea/
+frontend/build/
+frontend/*.iml
+frontend/local.properties
+frontend/*.apk
+
+# General
+.DS_Store
+.env
+.env.local
+*.swp
+*.swo
+*~
+.vscode/
+logs/
+*.log
